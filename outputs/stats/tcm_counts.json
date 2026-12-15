@@ -1,0 +1,36 @@
+{
+ "n": 969,
+ "age_not_recorded": 33,
+ "age_below_14": 39,
+ "age_at_most_6": 32,
+ "venule_pale": {
+  "n": 12,
+  "by_class": [
+   12,
+   0,
+   0,
+   0,
+   0
+  ],
+  "age_recorded": 7,
+  "age_not_recorded": 5,
+  "age_min": 1.0,
+  "age_max": 4.0
+ },
+ "venule_purple": {
+  "n": 9,
+  "by_class": [
+   2,
+   0,
+   6,
+   0,
+   1
+  ],
+  "age_recorded": 6,
+  "age_not_recorded": 3,
+  "age_min": 1.0,
+  "age_max": 3.0
+ },
+ "top25_n_at_most_25": 13,
+ "top25_n_min": 8
+}

@@ -1,0 +1,35 @@
+Research Use License, no redistribution
+
+Copyright (c) 2026 the authors of "A distribution-aware self-distilled
+ensemble network for small-sample imbalanced tabular classification with
+application to traditional Chinese medicine syndrome differentiation"
+
+1. Materials. This license covers the code, the TCM data set
+   (data/tcm/piwei_syndrome), the stored splits, the result files and the
+   outputs of this package that were written by the authors (the
+   "Materials"). The OpenML benchmark data sets in data/singlelabel, the
+   third-party libraries and the pretrained model checkpoints that the
+   package uses remain under their own licenses and terms of use.
+
+2. Permitted use. You may download, run, inspect and modify the Materials
+   for non-commercial research, teaching and peer review, and you may
+   publish results obtained with them if you cite the article above.
+
+3. No redistribution. You may not copy, publish, redistribute, sublicense,
+   sell or otherwise make available the Materials or modified versions of
+   them, in whole or in part, to any third party, including by uploading
+   them to a public or shared repository, without prior written permission
+   from the authors. Refer others to the official repository of the article
+   instead.
+
+4. TCM data. You may not attempt to identify a patient or a physician in
+   the TCM data set or link it with other data for that purpose.
+
+5. No warranty. The Materials are provided "as is", without warranty of any
+   kind, express or implied. In no event shall the authors be liable for any
+   claim, damages or other liability arising from the Materials or their
+   use. The Materials are not a medical device and must not be used for
+   clinical decisions.
+
+6. Termination. The permissions in this license end automatically if any of
+   its terms is breached.

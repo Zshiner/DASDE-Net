@@ -1,0 +1,80 @@
+dataset,feature,segment,lower,upper,reference_value,contains_reference,n,Normal,Hyperthyroid,Hypothyroid
+thyroid-new,T3-resin uptake,1,65,89.5,110,False,16,0.0485425,-0.0571707,0.00862823
+thyroid-new,T3-resin uptake,2,89.5,98.5,110,False,17,0.182056,-0.25042,0.0683642
+thyroid-new,T3-resin uptake,3,98.5,99.5,110,False,3,0.320587,-0.688695,0.368108
+thyroid-new,T3-resin uptake,4,99.5,101.5,110,False,9,0.127387,-0.448374,0.320986
+thyroid-new,T3-resin uptake,5,101.5,103.5,110,False,13,0.0845542,-0.138877,0.0543223
+thyroid-new,T3-resin uptake,6,103.5,106.5,110,False,23,0.182086,-0.0426503,-0.139436
+thyroid-new,T3-resin uptake,7,106.5,109.5,110,False,20,-0.031261,-0.0577482,0.0890092
+thyroid-new,T3-resin uptake,8,109.5,111.5,110,True,18,0.211115,-0.207936,-0.00317962
+thyroid-new,T3-resin uptake,9,111.5,113.5,110,False,15,0.173966,-0.232263,0.0582976
+thyroid-new,T3-resin uptake,10,113.5,117.5,110,False,27,-0.124268,-0.208635,0.332904
+thyroid-new,T3-resin uptake,11,117.5,119.5,110,False,14,-0.0876387,-0.105325,0.192964
+thyroid-new,T3-resin uptake,12,119.5,122.5,110,False,15,-0.0786839,-0.0469618,0.125646
+thyroid-new,T3-resin uptake,13,122.5,126,110,False,8,-0.210988,0.00609899,0.204889
+thyroid-new,T3-resin uptake,14,126,130.5,110,False,6,-0.163225,-0.0290054,0.192231
+thyroid-new,T3-resin uptake,15,130.5,137.5,110,False,6,-0.329886,0.0849737,0.244913
+thyroid-new,T3-resin uptake,16,137.5,144,110,False,5,-0.293042,0.142399,0.150643
+thyroid-new,Total T4,1,0.8,3.95,9.4,False,17,0.119677,0.0349132,-0.154591
+thyroid-new,Total T4,2,3.95,4.9,9.4,False,4,0.141805,-0.00775139,-0.134054
+thyroid-new,Total T4,3,4.9,5.2,9.4,False,3,0.0747103,0.148626,-0.223337
+thyroid-new,Total T4,4,5.2,5.45,9.4,False,2,0.488273,0.0261348,-0.514408
+thyroid-new,Total T4,5,5.45,5.65,9.4,False,2,0.546731,0.0562069,-0.602938
+thyroid-new,Total T4,6,5.65,6.2,9.4,False,6,0.437145,0.0884819,-0.525627
+thyroid-new,Total T4,7,6.2,6.4,9.4,False,4,0.379782,0.0452642,-0.425047
+thyroid-new,Total T4,8,6.4,6.6,9.4,False,5,0.515168,0.142484,-0.657653
+thyroid-new,Total T4,9,6.6,11.05,9.4,True,108,0.0881365,0.42796,-0.516096
+thyroid-new,Total T4,10,11.05,11.2,9.4,False,7,-0.39234,0.597622,-0.205282
+thyroid-new,Total T4,11,11.2,12.95,9.4,False,19,-0.547686,0.944539,-0.396853
+thyroid-new,Total T4,12,12.95,13.2,9.4,False,4,-0.7516,1.00955,-0.257946
+thyroid-new,Total T4,13,13.2,15.15,9.4,False,7,-0.693475,0.925649,-0.232174
+thyroid-new,Total T4,14,15.15,15.65,9.4,False,2,-0.590089,0.773426,-0.183337
+thyroid-new,Total T4,15,15.65,23,9.4,False,19,-0.320518,0.55435,-0.233832
+thyroid-new,Total T3,1,0.3,0.45,1.7,False,3,-0.0717258,-0.0217929,0.0935186
+thyroid-new,Total T3,2,0.45,0.75,1.7,False,10,0.0975643,-0.051598,-0.0459663
+thyroid-new,Total T3,3,0.75,0.95,1.7,False,4,0.142653,0.0975557,-0.240208
+thyroid-new,Total T3,4,0.95,1.05,1.7,False,5,0.230853,0.0898561,-0.32071
+thyroid-new,Total T3,5,1.05,1.15,1.7,False,10,0.0967295,0.173483,-0.270213
+thyroid-new,Total T3,6,1.15,1.25,1.7,False,12,-0.0867661,0.114633,-0.0278667
+thyroid-new,Total T3,7,1.25,1.45,1.7,False,18,0.231379,0.221256,-0.452634
+thyroid-new,Total T3,8,1.45,1.75,1.7,True,45,0.287693,0.400717,-0.68841
+thyroid-new,Total T3,9,1.75,1.85,1.7,False,20,0.102783,0.391809,-0.494592
+thyroid-new,Total T3,10,1.85,1.95,1.7,False,10,0.0870413,0.259488,-0.346529
+thyroid-new,Total T3,11,1.95,2.05,1.7,False,11,0.131427,0.129061,-0.260488
+thyroid-new,Total T3,12,2.05,2.15,1.7,False,9,0.0740749,0.239287,-0.313361
+thyroid-new,Total T3,13,2.15,2.65,1.7,False,24,-0.311254,0.553672,-0.242418
+thyroid-new,Total T3,14,2.65,2.95,1.7,False,8,-0.4375,0.591145,-0.153645
+thyroid-new,Total T3,15,2.95,3.2,1.7,False,3,-0.41989,0.625847,-0.205958
+thyroid-new,Total T3,16,3.2,10,1.7,False,22,-0.299184,0.493802,-0.194618
+thyroid-new,Basal TSH,1,0.3,0.35,1.3,False,2,0.0713689,-0.057737,-0.0136319
+thyroid-new,Basal TSH,2,0.35,0.65,1.3,False,12,0.0253806,-0.0754437,0.0500631
+thyroid-new,Basal TSH,3,0.65,0.75,1.3,False,8,0.027356,-0.151725,0.124369
+thyroid-new,Basal TSH,4,0.75,0.85,1.3,False,14,-0.0433552,-0.0277126,0.0710678
+thyroid-new,Basal TSH,5,0.85,0.95,1.3,False,16,-0.0847083,-0.0592314,0.14394
+thyroid-new,Basal TSH,6,0.95,1.05,1.3,False,17,-0.111743,-0.0774373,0.18918
+thyroid-new,Basal TSH,7,1.05,1.15,1.3,False,15,-0.105378,-0.230045,0.335423
+thyroid-new,Basal TSH,8,1.15,1.25,1.3,False,16,-0.0255452,-0.122059,0.147605
+thyroid-new,Basal TSH,9,1.25,1.35,1.3,True,17,0.0829313,-0.130402,0.0474703
+thyroid-new,Basal TSH,10,1.35,1.45,1.3,False,12,-0.0865269,-0.0193434,0.10587
+thyroid-new,Basal TSH,11,1.45,1.65,1.3,False,27,-0.252638,-0.14046,0.393098
+thyroid-new,Basal TSH,12,1.65,1.75,1.3,False,5,0.048921,-0.494715,0.445794
+thyroid-new,Basal TSH,13,1.75,2.05,1.3,False,18,0.249197,-0.476432,0.227235
+thyroid-new,Basal TSH,14,2.05,2.15,1.3,False,4,-0.226306,-0.268805,0.495111
+thyroid-new,Basal TSH,15,2.15,4.2,1.3,False,7,-0.343981,-0.291036,0.635017
+thyroid-new,Basal TSH,16,4.2,56.4,1.3,False,24,-0.293027,-0.160752,0.453779
+thyroid-new,ΔTSH after TRH,1,-0.7,-0.25,2.1,False,10,0.00303013,0.00269689,-0.00572701
+thyroid-new,ΔTSH after TRH,2,-0.25,0.05,2.1,False,22,0.178096,-0.262321,0.084225
+thyroid-new,ΔTSH after TRH,3,0.05,0.15,2.1,False,7,0.2569,-0.353235,0.0963346
+thyroid-new,ΔTSH after TRH,4,0.15,0.45,2.1,False,10,0.320429,-0.494061,0.173633
+thyroid-new,ΔTSH after TRH,5,0.45,0.65,2.1,False,7,0.562834,-0.737158,0.174324
+thyroid-new,ΔTSH after TRH,6,0.65,2.15,2.1,True,54,0.23598,-0.550987,0.315007
+thyroid-new,ΔTSH after TRH,7,2.15,2.25,2.1,False,5,0.0544534,-0.425824,0.371371
+thyroid-new,ΔTSH after TRH,8,2.25,2.85,2.1,False,15,0.0703218,-0.347791,0.277469
+thyroid-new,ΔTSH after TRH,9,2.85,2.95,2.1,False,3,-0.13723,-0.277817,0.415047
+thyroid-new,ΔTSH after TRH,10,2.95,4.65,2.1,False,43,-0.233783,-0.298819,0.532602
+thyroid-new,ΔTSH after TRH,11,4.65,5.2,2.1,False,3,-0.464301,-0.218541,0.682842
+thyroid-new,ΔTSH after TRH,12,5.2,6.55,2.1,False,9,-0.357918,-0.251846,0.609764
+thyroid-new,ΔTSH after TRH,13,6.55,8.05,2.1,False,6,-0.483271,-0.194472,0.677743
+thyroid-new,ΔTSH after TRH,14,8.05,12.05,2.1,False,5,-0.552633,-0.138131,0.690764
+thyroid-new,ΔTSH after TRH,15,12.05,14.05,2.1,False,2,-0.177106,-0.155232,0.332338
+thyroid-new,ΔTSH after TRH,16,14.05,56.3,2.1,False,14,-0.266777,-0.145156,0.411933

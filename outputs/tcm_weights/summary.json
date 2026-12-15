@@ -1,0 +1,74 @@
+{
+ "task": "weights of DASDE-Net on the TCM data set (RQ7)",
+ "command": "python analysis/tcm_weights_case.py",
+ "started_beijing": "2026-12-01 17:11:29",
+ "finished_beijing": "2026-12-01 17:11:50",
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "torch": "2.12.1+cpu",
+  "sklearn": "1.8.0",
+  "pandas": "3.0.2",
+  "platform": "Linux-4.18.0-553.80.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "machine": "x86_64"
+ },
+ "code_sha256": {
+  "dasde_net/dasde_net.py": "b197f5567be9456deaf3f8d23d82ec959993972f675635029ae483654bf4676c",
+  "dasde_net/dasde_net_weights.py": "4e9f970f1f97d74ccd580a9db99842fedb670a2bed702582de5ee8605d0b0a3f"
+ },
+ "dataset": "piwei_syndrome",
+ "fold_k": 0,
+ "seed": 0,
+ "n": 969,
+ "n_features": 271,
+ "n_train": 646,
+ "classes": [
+  "脾胃虚弱证",
+  "肝胃不和证",
+  "脾胃湿热证",
+  "脾胃虚寒证",
+  "胃阴虚证"
+ ],
+ "n_rows": 549,
+ "n_segments": 424,
+ "reference": {
+  "age": 45.0,
+  "sex": 0.0,
+  "duration": 3.0
+ },
+ "weight_unit": "class-centred score",
+ "e_star": "5;4;10;23;28;4;4;3;17;7",
+ "e_star_release": "5;4;10;23;28;4;4;3;17;7",
+ "test_fold": {
+  "n": 323,
+  "macro_f1": 0.7342878400782598,
+  "accuracy": 0.7585139318885449,
+  "macro_f1_diff": 0.0,
+  "accuracy_diff": 0.0
+ },
+ "table": {
+  "agree_test": 0.9659442724458205,
+  "agree_all": 0.9690402476780186,
+  "tv_test": 0.04957953129140554,
+  "tv_all": 0.0581075109268458,
+  "macro_f1_test": 0.7328682377217064,
+  "n_coordinates": 424,
+  "intercept": [
+   0.03912595163533776,
+   1.065788491569583,
+   0.3105107765403471,
+   -0.41733824681625775,
+   -0.9980869729290102
+  ]
+ },
+ "case_weights": {
+  "err_max": 7.105427357601002e-15,
+  "score_agree_all": 0.9989680082559339,
+  "score_agree_test": 0.9969040247678018
+ },
+ "runtime_seconds": {
+  "fit": 18.1,
+  "read": 2.6
+ }
+}

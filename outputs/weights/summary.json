@@ -1,0 +1,134 @@
+{
+ "task": "weights of DASDE-Net on two public data sets (RQ6)",
+ "command": "python analysis/weights_case.py",
+ "started_beijing": "2026-12-01 17:11:04",
+ "finished_beijing": "2026-12-01 17:11:24",
+ "settings": {
+  "outer_fold_k": 0,
+  "top_k": 5,
+  "weight_unit": "class-centred score"
+ },
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "torch": "2.12.1+cpu",
+  "sklearn": "1.8.0",
+  "pandas": "3.0.2",
+  "platform": "Linux-4.18.0-553.80.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "machine": "x86_64"
+ },
+ "code_sha256": {
+  "dasde_net/dasde_net.py": "b197f5567be9456deaf3f8d23d82ec959993972f675635029ae483654bf4676c",
+  "dasde_net/dasde_net_weights.py": "4e9f970f1f97d74ccd580a9db99842fedb670a2bed702582de5ee8605d0b0a3f"
+ },
+ "datasets": {
+  "ilpd": {
+   "e_star": "8;2;26;21;1;13;5;1;11;6",
+   "e_star_release": "8;2;26;21;1;13;5;1;11;6",
+   "test_fold": {
+    "n": 195,
+    "macro_f1": 0.654795376444861,
+    "accuracy": 0.7384615384615385,
+    "macro_f1_diff": 0.0,
+    "accuracy_diff": 0.0
+   },
+   "table": {
+    "agree_test": 0.9333333333333333,
+    "agree_all": 0.888507718696398,
+    "tv_test": 0.0466577264036089,
+    "tv_all": 0.06394747947203258,
+    "macro_f1_test": 0.6130952380952381,
+    "n_coordinates": 146,
+    "intercept": [
+     -0.1920259476165076,
+     0.1920259476165076
+    ]
+   },
+   "case_weights": {
+    "err_max": 2.6645352591003757e-15,
+    "score_agree_all": 0.9948542024013722,
+    "score_agree_test": 1.0
+   },
+   "runtime_seconds": {
+    "fit": 10.0,
+    "read": 0.6
+   },
+   "openml_did": 1480,
+   "n": 583,
+   "n_features": 10,
+   "classes": [
+    "Liver patient",
+    "Non-liver patient"
+   ],
+   "seed": 0,
+   "n_train": 388,
+   "n_rows": 38,
+   "n_segments": 146,
+   "reference": {
+    "Age": 45.0,
+    "Gender": 1.0,
+    "TB": 1.0,
+    "DB": 0.3,
+    "ALP": 208.5,
+    "ALT": 35.0,
+    "AST": 41.0,
+    "TP": 6.6,
+    "ALB": 3.1,
+    "A/G ratio": 0.9
+   }
+  },
+  "thyroid-new": {
+   "e_star": "15;16;7;11;6;4;18;20;14;11",
+   "e_star_release": "15;16;7;11;6;4;18;20;14;11",
+   "test_fold": {
+    "n": 72,
+    "macro_f1": 0.9614274390152704,
+    "accuracy": 0.9722222222222222,
+    "macro_f1_diff": 0.0,
+    "accuracy_diff": 0.0
+   },
+   "table": {
+    "agree_test": 1.0,
+    "agree_all": 0.9953488372093023,
+    "tv_test": 0.0032078286310532594,
+    "tv_all": 0.007831252565261447,
+    "macro_f1_test": 0.9614274390152704,
+    "n_coordinates": 79,
+    "intercept": [
+     -0.08151557205252259,
+     0.5836952774728568,
+     -0.5021797054203342
+    ]
+   },
+   "case_weights": {
+    "err_max": 3.552713678800501e-15,
+    "score_agree_all": 1.0,
+    "score_agree_test": 1.0
+   },
+   "runtime_seconds": {
+    "fit": 3.4,
+    "read": 0.2
+   },
+   "openml_did": 40682,
+   "n": 215,
+   "n_features": 5,
+   "classes": [
+    "Normal",
+    "Hyperthyroid",
+    "Hypothyroid"
+   ],
+   "seed": 0,
+   "n_train": 143,
+   "n_rows": 20,
+   "n_segments": 79,
+   "reference": {
+    "T3-resin uptake": 110.0,
+    "Total T4": 9.4,
+    "Total T3": 1.7,
+    "Basal TSH": 1.3,
+    "ΔTSH after TRH": 2.1
+   }
+  }
+ }
+}

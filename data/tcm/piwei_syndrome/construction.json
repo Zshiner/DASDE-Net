@@ -1,0 +1,24 @@
+{
+ "dataset": "piwei_syndrome",
+ "source": "case records of the Ancient and Modern Medical Record Cloud Platform",
+ "label_source": {
+  "case_text": 866,
+  "syndrome_field": 103
+ },
+ "filters": {
+  "min_cases_per_feature": 5,
+  "min_symptoms_per_case": 4,
+  "min_cases_per_class": 40
+ },
+ "label_noise_filter": "confident learning (Northcutt et al., 2021): cases whose recorded syndrome disagreed with their symptoms were removed",
+ "not_recorded": {
+  "age": 33,
+  "sex": 14,
+  "duration": 134
+ },
+ "positive_symptoms_per_case": {
+  "mean": 13.48,
+  "min": 4,
+  "max": 43
+ }
+}

@@ -1,0 +1,13 @@
+parameter,frozen,plateau_lo,plateau_hi,n_values,full_plateau,gmean_trend,degrading_variants
+A_bins,16.0,16.0,16.0,5,False,,bin8;bin32;bin64
+B_ratio,1.0,1.0,1.0,3,False,up,r05;r2
+net_number,10.0,3.0,20.0,5,False,,n1
+net_width,256.0,256.0,768.0,4,False,up,h128
+net_depth,2.0,2.0,3.0,3,False,up,d1
+net_dropout,0.1,0.1,0.1,3,False,up,dr0;dr20
+net_lr,0.001,0.001,0.002,3,False,up,lr05
+C_inner_folds,3.0,3.0,5.0,2,True,,
+C_epoch_mult,1.5,1.5,2.5,6,False,up,m100;m125
+C_soft_mix,0.2,0.1,0.4,3,True,,
+C_sharpen,2.0,1.0,3.0,3,True,,
+C_ema_decay,0.95,0.9,0.95,3,False,,ema99

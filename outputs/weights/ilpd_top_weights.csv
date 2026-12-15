@@ -1,0 +1,11 @@
+dataset,class_name,rank,row,feature,lower,upper,level,n,weight
+ilpd,Liver patient,1,DB > 1.25,DB,1.25,inf,,148,0.631437
+ilpd,Liver patient,2,ALT > 64.5,ALT,64.5,inf,,132,0.569007
+ilpd,Liver patient,3,Age ≤ 30.5,Age,-inf,30.5,,115,-0.418576
+ilpd,Liver patient,4,ALB > 4.05,ALB,4.05,inf,,72,-0.379011
+ilpd,Liver patient,5,0.65 < DB ≤ 1.25,DB,0.65,1.25,,70,0.32877
+ilpd,Non-liver patient,1,DB > 1.25,DB,1.25,inf,,148,-0.631437
+ilpd,Non-liver patient,2,ALT > 64.5,ALT,64.5,inf,,132,-0.569007
+ilpd,Non-liver patient,3,Age ≤ 30.5,Age,-inf,30.5,,115,0.418576
+ilpd,Non-liver patient,4,ALB > 4.05,ALB,4.05,inf,,72,0.379011
+ilpd,Non-liver patient,5,0.65 < DB ≤ 1.25,DB,0.65,1.25,,70,-0.32877

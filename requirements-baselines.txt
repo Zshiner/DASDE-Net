@@ -1,0 +1,18 @@
+# Extra packages for re-running the baselines (see baselines/CARDS.md).
+# Pinned where the version of the paper's runs is known.
+-r requirements.txt
+optuna==4.8.0
+xgboost==3.2.0
+lightgbm==4.6.0
+catboost         # the CatBoost runs used their own environment, see requirements-catboost.txt
+interpret-core==0.7.8        # EBM, baselines/ebm_default.py
+pytabkit==1.7.3              # RealMLP, baselines/realmlp_tpe.py
+pytorch-lightning==2.6.5     # used by pytabkit
+torchmetrics==1.9.0
+lightning-utilities==0.15.3
+# The foundation models are fixed by their checkpoints (listed in
+# baselines/CARDS.md and baselines/foundation_models.py); the tabpfn and tabicl package
+# versions of the original runs were not recorded.
+tabpfn           # TabPFN-3 checkpoint, see baselines/foundation_models.py
+tabicl           # TabICLv2 checkpoint
+tabdpt==1.2.0    # TabDPT v1.2 checkpoint

@@ -1,0 +1,21 @@
+dataset,feature,row,lower,upper,level,reference_value,contains_reference,n,Normal,Hyperthyroid,Hypothyroid
+thyroid-new,T3-resin uptake,T3-resin uptake ≤ 89.5,-inf,89.5,,110,False,16,-0.93602,1.69975,-0.763729
+thyroid-new,T3-resin uptake,89.5 < T3-resin uptake ≤ 99.5,89.5,99.5,,110,False,20,-0.764177,1.44832,-0.684147
+thyroid-new,T3-resin uptake,99.5 < T3-resin uptake ≤ 117.5,99.5,117.5,,110,True,125,0.0203675,-0.049103,0.0287354
+thyroid-new,T3-resin uptake,T3-resin uptake > 117.5,117.5,inf,,110,False,54,-0.102499,-0.701273,0.803773
+thyroid-new,Total T4,Total T4 ≤ 5.65,-inf,5.65,,9.4,False,29,-2.54009,-0.745603,3.28569
+thyroid-new,Total T4,5.65 < Total T4 ≤ 6.6,5.65,6.6,,9.4,False,15,-0.754922,-0.424566,1.17949
+thyroid-new,Total T4,6.6 < Total T4 ≤ 12.95,6.6,12.95,,9.4,True,134,-0.10067,0.141683,-0.0410127
+thyroid-new,Total T4,Total T4 > 12.95,12.95,inf,,9.4,False,37,-2.64556,4.06149,-1.41594
+thyroid-new,Total T3,Total T3 ≤ 0.95,-inf,0.95,,1.7,False,18,-0.865208,-0.994818,1.86003
+thyroid-new,Total T3,0.95 < Total T3 ≤ 1.45,0.95,1.45,,1.7,False,45,-0.418677,-0.607974,1.02665
+thyroid-new,Total T3,1.45 < Total T3 ≤ 2.65,1.45,2.65,,1.7,True,119,0.114988,0.445584,-0.560572
+thyroid-new,Total T3,Total T3 > 2.65,2.65,inf,,1.7,False,33,-0.598776,2.68886,-2.09008
+thyroid-new,Basal TSH,Basal TSH ≤ 1.15,-inf,1.15,,1.3,False,85,0.210134,0.537227,-0.747361
+thyroid-new,Basal TSH,1.15 < Basal TSH ≤ 1.65,1.15,1.65,,1.3,True,72,-0.0718208,-0.0429555,0.114776
+thyroid-new,Basal TSH,1.65 < Basal TSH ≤ 4.2,1.65,4.2,,1.3,False,34,-0.183189,-1.04282,1.22601
+thyroid-new,Basal TSH,Basal TSH > 4.2,4.2,inf,,1.3,False,24,-0.634799,-1.79161,2.42641
+thyroid-new,ΔTSH after TRH,ΔTSH after TRH ≤ 0.65,-inf,0.65,,2.1,False,56,-1.25681,1.96187,-0.705057
+thyroid-new,ΔTSH after TRH,0.65 < ΔTSH after TRH ≤ 4.65,0.65,4.65,,2.1,True,120,-0.0773549,-0.434765,0.51212
+thyroid-new,ΔTSH after TRH,4.65 < ΔTSH after TRH ≤ 8.05,4.65,8.05,,2.1,False,18,-0.938631,-1.74521,2.68384
+thyroid-new,ΔTSH after TRH,ΔTSH after TRH > 8.05,8.05,inf,,2.1,False,21,-2.1999,-2.297,4.49689

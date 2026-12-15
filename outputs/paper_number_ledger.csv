@@ -1,0 +1,316 @@
+key,format,text,value,source,locator
+abl/A1_gini/max_abs,d4,0.0019,0.0019487985564479774,outputs/stats/ablation.csv,"arm=A1_gini,max |delta|"
+abl/A3_step/accuracy/delta,a4,0.0011,0.001070138924259751,outputs/stats/ablation.csv,"arm=A3_step,metric=accuracy,col=delta"
+abl/A3_step/gmean/delta,a4,0.0124,-0.012430113026769484,outputs/stats/ablation.csv,"arm=A3_step,metric=gmean,col=delta"
+abl/A3_step/macro_f1/delta,a4,0.0035,-0.0034981956851456945,outputs/stats/ablation.csv,"arm=A3_step,metric=macro_f1,col=delta"
+abl/A4_oh/gmean/delta,a4,0.0840,-0.08395502608690669,outputs/stats/ablation.csv,"arm=A4_oh,metric=gmean,col=delta"
+abl/A4_oh/macro_f1/delta,a4,0.0448,-0.04479139181791703,outputs/stats/ablation.csv,"arm=A4_oh,metric=macro_f1,col=delta"
+abl/ABC_off/gmean/delta,a4,0.0577,-0.05773181642208507,outputs/stats/ablation.csv,"arm=ABC_off,metric=gmean,col=delta"
+abl/ABC_off/macro_f1/delta,a4,0.0248,-0.024785867242123668,outputs/stats/ablation.csv,"arm=ABC_off,metric=macro_f1,col=delta"
+abl/A_off/gmean/delta,a4,0.0393,-0.03931690250964544,outputs/stats/ablation.csv,"arm=A_off,metric=gmean,col=delta"
+abl/A_off/macro_f1/delta,a4,0.0178,-0.01782882128139294,outputs/stats/ablation.csv,"arm=A_off,metric=macro_f1,col=delta"
+abl/A_off/macro_f1/ds_lower,,19,19,outputs/stats/ablation.csv,"arm=A_off,metric=macro_f1,col=ds_lower"
+abl/A_off/macro_f1/ds_p,p,$p=0.0013$,0.0012786388397216797,outputs/stats/ablation.csv,"arm=A_off,metric=macro_f1,col=ds_p"
+abl/B1_rand/macro_f1/delta,a4,0.0123,-0.01232889641083581,outputs/stats/ablation.csv,"arm=B1_rand,metric=macro_f1,col=delta"
+abl/B1_rand/n_down_sig,,7,7,outputs/stats/ablation.csv,"arm=B1_rand,count p<0.05 & delta<0"
+abl/B2_train/accuracy/delta,s4,$+0.0006$,0.0005895756778714694,outputs/stats/ablation.csv,"arm=B2_train,metric=accuracy,col=delta"
+abl/B3_only/macro_f1/delta,a4,0.2322,-0.23220422765862284,outputs/stats/ablation.csv,"arm=B3_only,metric=macro_f1,col=delta"
+abl/B_off/accuracy/delta,a4,0.0017,0.0017416246606378968,outputs/stats/ablation.csv,"arm=B_off,metric=accuracy,col=delta"
+abl/B_off/gmean/delta,a4,0.0224,-0.0223531183010564,outputs/stats/ablation.csv,"arm=B_off,metric=gmean,col=delta"
+abl/B_off/macro_f1/delta,a4,0.0102,-0.010201465203107588,outputs/stats/ablation.csv,"arm=B_off,metric=macro_f1,col=delta"
+abl/B_off/macro_f1/ds_lower,,19,19,outputs/stats/ablation.csv,"arm=B_off,metric=macro_f1,col=ds_lower"
+abl/B_off/macro_f1/ds_p,p,$p=0.0021$,0.0021359920501708984,outputs/stats/ablation.csv,"arm=B_off,metric=macro_f1,col=ds_p"
+abl/C1_kd/accuracy/delta,a4,0.0018,-0.0018330984434302602,outputs/stats/ablation.csv,"arm=C1_kd,metric=accuracy,col=delta"
+abl/C1_kd/auroc/delta,a4,0.0016,-0.0016327763640038011,outputs/stats/ablation.csv,"arm=C1_kd,metric=auroc,col=delta"
+abl/C2_ema/gmean/delta,a4,0.0166,-0.01664944570993298,outputs/stats/ablation.csv,"arm=C2_ema,metric=gmean,col=delta"
+abl/C2_ema/macro_f1/delta,a4,0.0060,-0.005969799735286975,outputs/stats/ablation.csv,"arm=C2_ema,metric=macro_f1,col=delta"
+abl/C_off/gmean/delta,a4,0.0294,-0.029377309650824315,outputs/stats/ablation.csv,"arm=C_off,metric=gmean,col=delta"
+abl/C_off/macro_f1/delta,a4,0.0120,-0.011979479709594988,outputs/stats/ablation.csv,"arm=C_off,metric=macro_f1,col=delta"
+abl/N1_linear/gmean/delta,a4,0.0788,-0.07876502189451239,outputs/stats/ablation.csv,"arm=N1_linear,metric=gmean,col=delta"
+abl/N1_linear/macro_f1/delta,a4,0.0306,-0.030588431926349906,outputs/stats/ablation.csv,"arm=N1_linear,metric=macro_f1,col=delta"
+abl/n_arms,,18,18,outputs/stats/ablation.csv,distinct arms
+abl/n_targeted,,11,11,analysis/common.py,len(TARGETED_ARMS)
+bench/c_max,,19,19,data/datasets.csv,max classes
+bench/ir_max,d1,92.6,92.6,data/datasets.csv,max IR
+bench/ir_min,d2,2.33,2.33,data/datasets.csv,min IR
+bench/n_binary,,15,15,data/datasets.csv,n_classes==2
+bench/n_cc18,,10,10,data/datasets.csv,source==OpenML-CC18
+bench/n_classic,,15,15,analysis/common.py,len(CLASSIC)
+bench/n_classic_tuned,,12,12,analysis/common.py,len(CLASSIC)-len(UNTUNED)
+bench/n_ds,,23,23,data/datasets.csv,rows
+bench/n_found,,5,5,analysis/common.py,len(FOUND)
+bench/n_max,,2109,2109,data/datasets.csv,max n
+bench/n_min,,155,155,data/datasets.csv,min n
+bench/n_models,,21,21,analysis/common.py,baselines + DASDE-Net
+bench/n_multi,,8,8,data/datasets.csv,n_classes>2
+bench/n_pos_major,,6,6,data/singlelabel/*/raw.npz,binary sets with more label-1 than label-0 samples
+bench/n_rivals,,20,20,analysis/common.py,len(CLASSIC)+len(FOUND)
+bench/n_splits,,690,690,data/datasets.csv,sum n_splits
+cfg/ALPHA,g,0.2,0.2,dasde_net/*.py,constant ALPHA
+cfg/BINS,,16,16,dasde_net/*.py,constant BINS
+cfg/DEPTH,,2,2,dasde_net/*.py,constant DEPTH
+cfg/DROPOUT,g,0.1,0.1,dasde_net/*.py,constant DROPOUT
+cfg/EMA_DECAY,g,0.95,0.95,dasde_net/*.py,constant EMA_DECAY
+cfg/ES_MAX_EP,,1000,1000,dasde_net/*.py,constant ES_MAX_EP
+cfg/ES_PATIENCE,,16,16,dasde_net/*.py,constant ES_PATIENCE
+cfg/HIDDEN,,256,256,dasde_net/*.py,constant HIDDEN
+cfg/LAM,g,0.01,0.01,dasde_net/*.py,constant LAM
+cfg/LR,g,0.001,0.001,dasde_net/*.py,constant LR
+cfg/MAX_ITER,,400,400,dasde_net/*.py,constant MAX_ITER
+cfg/MAX_LEVELS,,4,4,dasde_net/*.py,constant MAX_LEVELS
+cfg/MIX,g,0.25,0.25,dasde_net/*.py,constant MIX
+cfg/MULT,g,1.5,1.5,dasde_net/*.py,constant MULT
+cfg/N_CUTS,,3,3,dasde_net/*.py,constant N_CUTS
+cfg/N_FOLD,,3,3,dasde_net/*.py,constant N_FOLD
+cfg/N_NET,,10,10,dasde_net/*.py,constant N_NET
+cfg/RATIO,g,1,1.0,dasde_net/*.py,constant RATIO
+cfg/SEED_STEP,,10007,10007,dasde_net/*.py,constant SEED_STEP
+cfg/SHARP,g,2,2.0,dasde_net/*.py,constant SHARP
+cfg/SYN_MAX,,6000,6000,dasde_net/*.py,constant SYN_MAX
+cfg/SYN_PER_ROW,,20,20,dasde_net/*.py,constant SYN_PER_ROW
+cfg/WD,g,0.0002,0.0002,dasde_net/*.py,constant WD
+ctl/la25/accuracy/delta,a4,0.0039,-0.0038516039232867417,outputs/stats/controls.csv,"arm=la25,metric=accuracy,col=delta"
+ctl/la25/bal_acc/delta,a4,0.0031,0.003079736224066139,outputs/stats/controls.csv,"arm=la25,metric=bal_acc,col=delta"
+ctl/la25/gmean/delta,a4,0.0111,0.011136755962455855,outputs/stats/controls.csv,"arm=la25,metric=gmean,col=delta"
+cw/adopt_max,pct0,89\%,0.8855072463768116,outputs/stats/class_weight.csv,max adoption
+cw/adopt_min,pct0,50\%,0.4985507246376812,outputs/stats/class_weight.csv,min adoption
+cw/base/accuracy/max,a4,0.0097,-0.00973537982429932,outputs/stats/class_weight.csv,"line=cw-base,metric=accuracy,max"
+cw/base/accuracy/min,a4,0.0302,-0.03024438307332008,outputs/stats/class_weight.csv,"line=cw-base,metric=accuracy,min"
+cw/base/gmean/max,d4,0.1116,0.11155457325656508,outputs/stats/class_weight.csv,"line=cw-base,metric=gmean,max"
+cw/base/gmean/min,d4,0.0467,0.046717592531975896,outputs/stats/class_weight.csv,"line=cw-base,metric=gmean,min"
+cw/base/macro_f1/max,d4,0.0246,0.024598667243539554,outputs/stats/class_weight.csv,"line=cw-base,metric=macro_f1,max"
+cw/base/macro_f1/min,d4,0.0056,0.005562688415362107,outputs/stats/class_weight.csv,"line=cw-base,metric=macro_f1,min"
+cw/ours/extra_trees_cw/macro_f1/delta,s4,$-0.0024$,-0.0024221756186152024,outputs/stats/class_weight.csv,"line=ours-cw,arm=extra_trees_cw,metric=macro_f1"
+cw/ours/gmean/lose_max,a4,0.0467,-0.046665887239923085,outputs/stats/class_weight.csv,"line=ours-cw,metric=gmean,holm lose,largest |delta|"
+cw/ours/gmean/lose_min,a4,0.0192,-0.019210062138248944,outputs/stats/class_weight.csv,"line=ours-cw,metric=gmean,holm lose,smallest |delta|"
+cw/ours/gmean/n_lose,w,six,6,outputs/stats/class_weight.csv,"line=ours-cw,metric=gmean,holm lose"
+cw/ours/macro_f1/n_tie,,3,3,outputs/stats/class_weight.csv,"line=ours-cw,metric=macro_f1,holm tie"
+cw/ours/macro_f1/n_win,,4,4,outputs/stats/class_weight.csv,"line=ours-cw,metric=macro_f1,holm win"
+effc/dasde_net/n,,69,69,outputs/stats/efficiency.csv,"arm=dasde_net,col=n"
+effc/dasde_net/sec_mean,d1,17.2,17.228405797101445,outputs/stats/efficiency.csv,"arm=dasde_net,col=sec_mean"
+effc/dasde_net/sec_med,d1,11.3,11.31,outputs/stats/efficiency.csv,"arm=dasde_net,col=sec_med"
+effc/ebm/n_ours_faster,int,58,58.0,outputs/stats/efficiency.csv,"arm=ebm,col=n_ours_faster"
+expert/coverage/top5/n_positive,,25,25,outputs/stats/expert_coverage.csv,"part=top5,weight>0"
+expert/direction/delta,d2,0.57,0.5703703703703704,outputs/stats/expert_direction.csv,col=delta
+expert/direction/flipped_kept,int,10,10.0,outputs/stats/expert_direction.csv,col=flipped_kept
+expert/direction/mean_agree,d2,3.87,3.8666666666666667,outputs/stats/expert_direction.csv,col=mean_agree
+expert/direction/mean_disagree,d2,2.67,2.666666666666667,outputs/stats/expert_direction.csv,col=mean_disagree
+expert/direction/n_agree,int,45,45.0,outputs/stats/expert_direction.csv,col=n_agree
+expert/direction/n_disagree,int,15,15.0,outputs/stats/expert_direction.csv,col=n_disagree
+expert/direction/p,p,$p=9.8\times10^{-4}$,0.0009832403461275212,outputs/stats/expert_direction.csv,col=p
+expert/direction/target_kept,int,40,40.0,outputs/stats/expert_direction.csv,col=target_kept
+expert/direction/u,d1,530.0,530.0,outputs/stats/expert_direction.csv,col=u
+expert/kappa/max,d2,0.74,0.7442326980942828,outputs/stats/expert_kappa.csv,max over pairs
+expert/kappa/mean,d2,0.64,0.6399823875971457,outputs/stats/expert_kappa.csv,pair=mean
+expert/kappa/min,d2,0.55,0.5540308747855918,outputs/stats/expert_kappa.csv,min over pairs
+expert/mean/control/n,int,20,20,outputs/stats/expert_groups.csv,"rater=mean,group=control,col=n"
+expert/mean/flipped/mean,d2,2.37,2.3666666666666667,outputs/stats/expert_groups.csv,"rater=mean,group=flipped,col=mean"
+expert/mean/flipped/n,int,10,10,outputs/stats/expert_groups.csv,"rater=mean,group=flipped,col=n"
+expert/mean/flipped/sd,d2,1.00,0.9993825254119493,outputs/stats/expert_groups.csv,"rater=mean,group=flipped,col=sd"
+expert/mean/low/n,int,10,10,outputs/stats/expert_groups.csv,"rater=mean,group=low,col=n"
+expert/mean/negative/agree,pct0,40\%,0.4,outputs/stats/expert_groups.csv,"rater=mean,group=negative,col=agree"
+expert/mean/negative/mean,d2,3.62,3.622222222222222,outputs/stats/expert_groups.csv,"rater=mean,group=negative,col=mean"
+expert/mean/negative/n,int,15,15,outputs/stats/expert_groups.csv,"rater=mean,group=negative,col=n"
+expert/mean/positive/agree,pct0,76\%,0.76,outputs/stats/expert_groups.csv,"rater=mean,group=positive,col=agree"
+expert/mean/positive/mean,d2,4.19,4.1866666666666665,outputs/stats/expert_groups.csv,"rater=mean,group=positive,col=mean"
+expert/mean/positive/n,int,25,25,outputs/stats/expert_groups.csv,"rater=mean,group=positive,col=n"
+expert/mean/target/mean,d2,3.98,3.975,outputs/stats/expert_groups.csv,"rater=mean,group=target,col=mean"
+expert/mean/target/n,int,40,40,outputs/stats/expert_groups.csv,"rater=mean,group=target,col=n"
+expert/mean/target/sd,d2,0.85,0.8486204659072837,outputs/stats/expert_groups.csv,"rater=mean,group=target,col=sd"
+expert/mean/target_vs_control/p,p,$p=1.8\times10^{-4}$,0.00018095442727210506,outputs/stats/expert_tests.csv,"rater=mean,test=target_vs_control,col=p"
+expert/mean/target_vs_flipped/delta,d2,0.75,0.7475,outputs/stats/expert_tests.csv,"rater=mean,test=target_vs_flipped,col=delta"
+expert/mean/target_vs_flipped/p,p,$p=2.8\times10^{-4}$,0.00027612095226866803,outputs/stats/expert_tests.csv,"rater=mean,test=target_vs_flipped,col=p"
+expert/mean/target_vs_flipped/u,d1,349.5,349.5,outputs/stats/expert_tests.csv,"rater=mean,test=target_vs_flipped,col=u"
+expert/n_items,,60,60,outputs/stats/expert_items.csv,rows
+expert/r1/target_vs_flipped/p,p,$p=0.0032$,0.003182658827320361,outputs/stats/expert_tests.csv,"rater=r1,test=target_vs_flipped,col=p"
+expert/r2/target_vs_flipped/p,p,$p=0.0012$,0.0012317121007187448,outputs/stats/expert_tests.csv,"rater=r2,test=target_vs_flipped,col=p"
+expert/r3/target_vs_flipped/p,p,$p=9.3\times10^{-5}$,9.298043977532982e-05,outputs/stats/expert_tests.csv,"rater=r3,test=target_vs_flipped,col=p"
+expert/target/n_ge4,,25,25,outputs/stats/expert_items.csv,target items with mean >= 4
+fried/macro_f1/CD,d2,6.53,6.530295947168992,outputs/stats/friedman.csv,metric=macro_f1
+fried/macro_f1/F,d2,10.67,10.673639419816375,outputs/stats/friedman.csv,metric=macro_f1
+fried/macro_f1/chi2,d1,150.3,150.27019396369178,outputs/stats/friedman.csv,metric=macro_f1
+fried/macro_f1/p,p,$p=5.6\times10^{-22}$,5.579712243189033e-22,outputs/stats/friedman.csv,metric=macro_f1
+fried/n_beyond_cd,,6,6,outputs/stats/avg_rank.csv + friedman.csv,count rank(model)-rank(ours)>CD for macro-F1
+ix/I/AB/gmean/ds_p,p,$p=0.17$,0.16952300071716309,outputs/stats/interaction.csv,"pair=AB,metric=gmean,col=ds_p"
+ix/I/AB/macro_f1/ds_p,p,$p=0.10$,0.10454297065734863,outputs/stats/interaction.csv,"pair=AB,metric=macro_f1,col=ds_p"
+ix/I/AC/gmean/ds_p,p,$p=0.033$,0.032669782638549805,outputs/stats/interaction.csv,"pair=AC,metric=gmean,col=ds_p"
+ix/I/AC/macro_f1/ds_p,p,$p=0.0039$,0.003874063491821289,outputs/stats/interaction.csv,"pair=AC,metric=macro_f1,col=ds_p"
+ix/I/BC/accuracy/value,s4,$-0.0022$,-0.0022089627404306895,outputs/stats/interaction.csv,"pair=BC,metric=accuracy,col=value"
+ix/I/BC/auroc/value,s4,$-0.0012$,-0.0011699177004793088,outputs/stats/interaction.csv,"pair=BC,metric=auroc,col=value"
+ix/I/BC/gmean/ds_p,p,$p=0.0091$,0.00914621353149414,outputs/stats/interaction.csv,"pair=BC,metric=gmean,col=ds_p"
+ix/I/BC/macro_f1/ds_p,p,$p=0.0054$,0.005414485931396484,outputs/stats/interaction.csv,"pair=BC,metric=macro_f1,col=ds_p"
+main/gmean/found/gain_max,d4,0.0637,0.06373025546165323,outputs/stats/main_table.csv,"metric=gmean,max(-delta)"
+main/gmean/found/gain_min,d4,0.0321,0.03205112388454745,outputs/stats/main_table.csv,"metric=gmean,min(-delta)"
+main/gmean/kumo/ds_holm,p,$p=0.056$,0.05625271797180176,outputs/stats/main_table.csv,"metric=gmean,arm=kumo,col=ds_holm_p"
+main/macro_f1/all/lose,,19,19,outputs/stats/main_table.csv,"metric=macro_f1,count sig=lose"
+main/macro_f1/catboost/gain,d4,0.0117,0.011655955813210883,outputs/stats/main_table.csv,"metric=macro_f1,arm=catboost,col=-delta"
+main/macro_f1/classic/ds_lose,,14,14,outputs/stats/main_table.csv,"metric=macro_f1,count ds_sig=lose"
+main/macro_f1/ebm/ds_holm,p,$p=0.12$,0.11734342575073242,outputs/stats/main_table.csv,"metric=macro_f1,arm=ebm,col=ds_holm_p"
+main/macro_f1/ebm/gain,d4,0.0218,0.02175534899907372,outputs/stats/main_table.csv,"metric=macro_f1,arm=ebm,col=-delta"
+main/macro_f1/ebm/loss,,8,8,outputs/stats/main_table.csv,"metric=macro_f1,arm=ebm,col=ds_loss"
+main/macro_f1/ebm/win,,15,15,outputs/stats/main_table.csv,"metric=macro_f1,arm=ebm,col=ds_win"
+main/macro_f1/kumo/gain,s4,$-0.0004$,-0.00038504516032822345,outputs/stats/main_table.csv,"metric=macro_f1,arm=kumo,col=-delta"
+main/macro_f1/kumo/holm,p,$p=0.048$,0.04759366467765081,outputs/stats/main_table.csv,"metric=macro_f1,arm=kumo,col=holm_p"
+main/macro_f1/lightgbm/gain,d4,0.0157,0.015735539524462716,outputs/stats/main_table.csv,"metric=macro_f1,arm=lightgbm,col=-delta"
+main/macro_f1/ours/mean,d4,0.7455,0.7454595167792885,outputs/stats/main_ours_mean.csv,metric=macro_f1
+main/macro_f1/tabdpt/gain,s4,$+0.0140$,0.014037979544799795,outputs/stats/main_table.csv,"metric=macro_f1,arm=tabdpt,col=-delta"
+main/macro_f1/tabicl/gain,s4,$+0.0064$,0.006444021798329369,outputs/stats/main_table.csv,"metric=macro_f1,arm=tabicl,col=-delta"
+op/ds/macro_f1/classic/higher,,12,12,outputs/stats/operating_point.csv,"level=ds,metric=macro_f1,classic,count sig=higher"
+op/ds/macro_f1/ebm/delta,s4,$+0.0018$,0.0018396728464675869,outputs/stats/operating_point.csv,"level=ds,metric=macro_f1,arm=ebm,col=delta"
+op/ds/macro_f1/extra_trees/delta,s4,$+0.0070$,0.007030812349614359,outputs/stats/operating_point.csv,"level=ds,metric=macro_f1,arm=extra_trees,col=delta"
+op/ds/macro_f1/kumo/gain,d4,0.0132,0.013157761578006546,outputs/stats/operating_point.csv,"level=ds,metric=macro_f1,arm=kumo,-delta"
+op/ds/macro_f1/tabicl/gain,d4,0.0105,0.010513162211884617,outputs/stats/operating_point.csv,"level=ds,metric=macro_f1,arm=tabicl,-delta"
+op/grid/max,g,1.5,1.5,experiments/operating_point/op_select.py,TAUS
+op/grid/min,g,$-0.5$,-0.5,experiments/operating_point/op_select.py,TAUS
+op/grid/n,,17,17,experiments/operating_point/op_select.py,TAUS
+op/grid/step,g,0.125,0.125,experiments/operating_point/op_select.py,TAUS
+op/n_classic,,14,14,outputs/stats/operating_point.csv,distinct arms among the task-trained
+op/n_models,,20,20,outputs/stats/operating_point.csv,distinct arms + DASDE-Net
+op/n_rivals,,19,19,outputs/stats/operating_point.csv,distinct arms
+op/rank/bench/tuned/dasde_net/avg,d2,7.09,7.086956521739131,outputs/stats/operating_point_ranks.csv,"scope=bench,setting=tuned,model=dasde_net,col=avg_rank"
+op/rank/bench/tuned/dasde_net/mean,d4,0.7492,0.7492042681471258,outputs/stats/operating_point_ranks.csv,"scope=bench,setting=tuned,model=dasde_net,col=mean_macro_f1"
+op/rank/bench/tuned/ebm/avg,d2,7.43,7.434782608695652,outputs/stats/operating_point_ranks.csv,"scope=bench,setting=tuned,model=ebm,col=avg_rank"
+op/rank/bench/tuned/ebm/mean,d4,0.7474,0.7473645953006584,outputs/stats/operating_point_ranks.csv,"scope=bench,setting=tuned,model=ebm,col=mean_macro_f1"
+op/rank/tcm/tuned/dasde_net/avg,d2,4.77,4.766666666666667,outputs/stats/operating_point_ranks.csv,"scope=tcm,setting=tuned,model=dasde_net,col=avg_rank"
+op/self/bench/dasde_net/macro_f1/delta,d4,0.0037,0.0037447513678373883,outputs/stats/operating_point_self.csv,"scope=bench,arm=dasde_net,metric=macro_f1,col=delta"
+op/self/bench/found/macro_f1/max,d4,0.0228,0.022840757558205405,outputs/stats/operating_point_self.csv,"scope=bench,metric=macro_f1,found,max delta"
+op/self/bench/found/macro_f1/min,d4,0.0165,0.016517467785515744,outputs/stats/operating_point_self.csv,"scope=bench,metric=macro_f1,found,min delta"
+op/tau/bench/classic/median_min,g,0,0.0,outputs/stats/operating_point_tau.csv,"scope=bench,classic,min of median"
+op/tau/bench/classic/n_median_zero,,10,10,outputs/stats/operating_point_tau.csv,"scope=bench,classic,count median=0"
+op/tau/bench/dasde_net/median,g,0.375,0.375,outputs/stats/operating_point_tau.csv,"scope=bench,arm=dasde_net,col=median"
+op/tau/bench/ebm/median,g,0.5,0.5,outputs/stats/operating_point_tau.csv,"scope=bench,arm=ebm,col=median"
+op/tau/bench/found/median_max,g,0.5,0.5,outputs/stats/operating_point_tau.csv,"scope=bench,found,max of median"
+op/tau/bench/found/median_min,g,0.375,0.375,outputs/stats/operating_point_tau.csv,"scope=bench,found,min of median"
+op/tcm_t/macro_f1/higher,,4,4,outputs/stats/operating_point.csv,"level=tcm_t,metric=macro_f1,count sig=higher"
+par/d1/macro_f1/delta,s4,$-0.0095$,-0.009491126355910625,outputs/stats/parameters.csv,"arm=d1,metric=macro_f1"
+par/dr0/macro_f1/delta,s4,$-0.0051$,-0.005067713590925202,outputs/stats/parameters.csv,"arm=dr0,metric=macro_f1"
+par/h128/macro_f1/delta,s4,$-0.0029$,-0.0028518789035450933,outputs/stats/parameters.csv,"arm=h128,metric=macro_f1"
+par/m100/gmean/delta,s4,$-0.0101$,-0.010106390450281985,outputs/stats/parameters.csv,"arm=m100,metric=gmean"
+par/m100/macro_f1/delta,s4,$-0.0025$,-0.0024588362861980694,outputs/stats/parameters.csv,"arm=m100,metric=macro_f1"
+par/n1/auroc/delta,a4,0.0043,-0.00429250032648123,outputs/stats/parameters.csv,"arm=n1,metric=auroc"
+par/n1/macro_f1/delta,a4,0.0045,-0.00453593109555419,outputs/stats/parameters.csv,"arm=n1,metric=macro_f1"
+par/n1/macro_f1/delta,s4,$-0.0045$,-0.00453593109555419,outputs/stats/parameters.csv,"arm=n1,metric=macro_f1"
+par/n_changed,,19,19,outputs/stats/parameters.csv,arms with a substantial difference
+par/n_flat,,12,12,outputs/stats/parameters.csv,arms without any substantial difference
+par/n_full,,3,3,outputs/stats/parameters_plateau.csv,count full_plateau
+par/n_macro,,6,6,outputs/stats/parameters.csv,arms with a substantial macro-F1 difference
+par/n_params,,12,12,outputs/stats/parameters_plateau.csv,rows
+par/n_rising,,6,6,outputs/stats/parameters_plateau.csv,count gmean_trend == up
+par/n_variants,,31,31,outputs/stats/parameters.csv,distinct arms
+par/n_wide,,9,9,outputs/stats/parameters_plateau.csv,count not full_plateau
+par/r05/macro_f1/delta,s4,$-0.0027$,-0.002711635679364009,outputs/stats/parameters.csv,"arm=r05,metric=macro_f1"
+par/r2/accuracy/delta,a4,0.0025,-0.0024885078474287258,outputs/stats/parameters.csv,"arm=r2,metric=accuracy"
+par/r2/gmean/delta,a4,0.0081,0.008113863721683908,outputs/stats/parameters.csv,"arm=r2,metric=gmean"
+par/thr/t002/value,g,0.002,0.002,outputs/stats/parameters_threshold.csv,threshold=0.002
+parval/h128,,128,128,analysis/parameters.py,GROUPS[net_width] arm h128
+parval/r05,g,0.5,0.5,analysis/parameters.py,GROUPS[B_ratio] arm r05
+parval/r2,g,2,2.0,analysis/parameters.py,GROUPS[B_ratio] arm r2
+pc/ours-pc/macro_f1/n_win,,4,4,outputs/stats/prior_correction.csv,"line=ours-pc,metric=macro_f1,significant positive"
+pc/pc-raw/accuracy/max,a4,0.0477,-0.04770956591353888,outputs/stats/prior_correction.csv,"line=pc-raw,metric=accuracy,max"
+pc/pc-raw/accuracy/min,a4,0.0629,-0.0628517528934528,outputs/stats/prior_correction.csv,"line=pc-raw,metric=accuracy,min"
+pc/pc-raw/bal_acc/max,d4,0.0699,0.06993585521220427,outputs/stats/prior_correction.csv,"line=pc-raw,metric=bal_acc,max"
+pc/pc-raw/bal_acc/min,d4,0.0614,0.06136685138668152,outputs/stats/prior_correction.csv,"line=pc-raw,metric=bal_acc,min"
+pc/pc-raw/gmean/max,d4,0.1542,0.1541826847024377,outputs/stats/prior_correction.csv,"line=pc-raw,metric=gmean,max"
+pc/pc-raw/gmean/min,d4,0.1292,0.12915634800191983,outputs/stats/prior_correction.csv,"line=pc-raw,metric=gmean,min"
+pc/pc-raw/kumo/macro_f1/delta,a4,0.0086,-0.008567395504543258,outputs/stats/prior_correction.csv,"line=pc-raw,arm=kumo,metric=macro_f1"
+pc/pc-raw/tabpfn35/macro_f1/delta,a4,0.0023,-0.002339933028516497,outputs/stats/prior_correction.csv,"line=pc-raw,arm=tabpfn35,metric=macro_f1"
+pcb/B_off/major/gain,a4,0.0074,-0.007366201560405302,outputs/stats/perclass_bucket_recall.csv,"arm=B_off,bucket=major"
+pcb/B_off/rare/gain,a4,0.0578,0.05779433379634962,outputs/stats/perclass_bucket_recall.csv,"arm=B_off,bucket=rare"
+pcr/classic/gain_max,d4,0.1191,0.11914333333333334,outputs/stats/perclass_rare_f1.csv,max delta classic
+pcr/classic/gain_min,d4,0.0295,0.029531449275362318,outputs/stats/perclass_rare_f1.csv,min delta classic
+pcr/found/gain_max,d4,0.0702,0.07023855072463768,outputs/stats/perclass_rare_f1.csv,max delta found
+pcr/found/gain_min,d4,0.0173,0.017259710144927536,outputs/stats/perclass_rare_f1.csv,min delta found
+pcr/n_win,,20,20,outputs/stats/perclass_rare_f1.csv,count holm<0.05 & delta>0
+proto/n_folds,,3,3,results/main/dasde_net.csv,distinct k%3
+proto/n_seeds,,10,10,results/main/dasde_net.csv,distinct k//3
+proto/tpe_trials,,200,200,baselines/classical_tpe.py,study.optimize(n_trials=...)
+rank/kumo/avg,d2,4.41,4.413043478260869,outputs/stats/main_ranks.csv,model=kumo
+rank/kumo/champ,,5,5,outputs/stats/main_ranks.csv,model=kumo
+rank/ours/avg,d2,6.17,6.173913043478261,outputs/stats/main_ranks.csv,model=OURS
+rank/ours/champ,,7,7,outputs/stats/main_ranks.csv,model=OURS
+rank/tabicl/avg,d2,7.43,7.434782608695652,outputs/stats/main_ranks.csv,model=tabicl
+robust/nasa/macro_f1/classic/higher,,6,6,outputs/stats/nasa_excluded.csv,"metric=macro_f1,classic,count sig=higher"
+robust/nasa/n_ds,,18,18,outputs/stats/nasa_excluded.csv,col=n
+robust/nasa/rank/ours/avg,d2,7.06,7.055555555555555,outputs/stats/nasa_excluded_ranks.csv,"model=OURS,col=avg_rank"
+robust/rare_ds/classic/higher,,11,11,outputs/stats/perclass_rare_f1_ds.csv,"all,classic,count sig=higher"
+robust/tcm/macro_f1/higher,,6,6,outputs/stats/tcm_corrected.csv,"metric=macro_f1,count sig=higher"
+robust/tcmcount/age_at_most_6,,32,32,outputs/stats/tcm_counts.json,/age_at_most_6
+robust/tcmcount/age_below_14,,39,39,outputs/stats/tcm_counts.json,/age_below_14
+robust/tcmcount/venule_pale/age_max,int,4,4.0,outputs/stats/tcm_counts.json,/venule_pale/age_max
+robust/tcmcount/venule_pale/age_min,int,1,1.0,outputs/stats/tcm_counts.json,/venule_pale/age_min
+robust/tcmcount/venule_pale/age_recorded,,7,7,outputs/stats/tcm_counts.json,/venule_pale/age_recorded
+robust/tcmcount/venule_pale/n,,12,12,outputs/stats/tcm_counts.json,/venule_pale/n
+strata/ir3_10/nsets,,11,11,outputs/stats/strata.csv,"metric=gmean,stratum=IR 3-10,arm=kumo"
+strata/macro_f1/xgboost/n_sig_pos,,7,7,outputs/stats/strata.csv,"metric=macro_f1,arm=xgboost,count delta>0&p<0.05"
+strata/macro_f1/xgboost/n_strata,,8,8,outputs/stats/strata.csv,"metric=macro_f1,arm=xgboost,rows"
+tcm/class/0/n,,355,355,data/tcm/piwei_syndrome/raw.npz,count of y=0
+tcm/class/1/n,,305,305,data/tcm/piwei_syndrome/raw.npz,count of y=1
+tcm/class/2/n,,138,138,data/tcm/piwei_syndrome/raw.npz,count of y=2
+tcm/class/3/n,,105,105,data/tcm/piwei_syndrome/raw.npz,count of y=3
+tcm/class/4/n,,66,66,data/tcm/piwei_syndrome/raw.npz,count of y=4
+tcm/cls/4/recall,d4,0.6909,0.690909090909091,outputs/stats/tcm_classwise.csv,"label=4,col=recall"
+tcm/f,,271,271,data/tcm/piwei_syndrome/raw.npz,columns
+tcm/ir,d2,5.38,5.378787878787879,data/tcm/piwei_syndrome/raw.npz,largest / smallest class
+tcm/main/auprc/ours/mean,d4,0.8526,0.8525739883897114,outputs/stats/tcm_ours.csv,"metric=auprc,col=mean"
+tcm/main/auroc/all/lose,,18,18,outputs/stats/tcm_main.csv,"metric=auroc,count sig=lose"
+tcm/main/auroc/ours/mean,d4,0.9524,0.9524078731212333,outputs/stats/tcm_ours.csv,"metric=auroc,col=mean"
+tcm/main/macro_f1/all/lose,,14,14,outputs/stats/tcm_main.csv,"metric=macro_f1,count sig=lose"
+tcm/main/macro_f1/kumo/holm,p,$p=2.2\times10^{-5}$,2.1902844309806824e-05,outputs/stats/tcm_main.csv,"metric=macro_f1,arm=kumo,col=holm_p"
+tcm/main/macro_f1/kumo/mean,d4,0.7669,0.7668728121113195,outputs/stats/tcm_main.csv,"metric=macro_f1,arm=kumo,col=mean_arm"
+tcm/main/macro_f1/ours/mean,d4,0.7424,0.742381799973405,outputs/stats/tcm_ours.csv,"metric=macro_f1,col=mean"
+tcm/main/macro_f1/ours/sd,d4,0.0231,0.023051234319464167,outputs/stats/tcm_ours.csv,"metric=macro_f1,col=sd"
+tcm/main/macro_f1/tabicl/holm,p,$p=0.0039$,0.003883782774209976,outputs/stats/tcm_main.csv,"metric=macro_f1,arm=tabicl,col=holm_p"
+tcm/main/macro_f1/tabicl/mean,d4,0.7549,0.7548842543553637,outputs/stats/tcm_main.csv,"metric=macro_f1,arm=tabicl,col=mean_arm"
+tcm/main/macro_f1/xgboost/gain,d4,0.0141,0.014092726020100366,outputs/stats/tcm_main.csv,"metric=macro_f1,arm=xgboost,col=-delta"
+tcm/n,,969,969,data/tcm/piwei_syndrome/raw.npz,rows
+tcm/n_splits,,30,30,data/tcm/piwei_syndrome/folds.npz,rows of meta
+tcm/n_sym,,268,268,data/tcm/piwei_syndrome/raw.npz,"columns other than age, sex and duration"
+tcm/pcr/kumo/mean,d4,0.8090,0.8089666666666667,outputs/stats/tcm_rare_f1.csv,arm=kumo
+tcm/pcr/n_tie,,12,12,outputs/stats/tcm_rare_f1.csv,count holm>=0.05
+tcm/pcr/n_win,,6,6,outputs/stats/tcm_rare_f1.csv,count holm<0.05 & delta>0
+tcm/pcr/ours/mean,d4,0.7578,0.7578233333333333,outputs/stats/tcm_rare_f1.csv,col=mean_ours
+tcm/pcr/tabicl/mean,d4,0.7913,0.7912899999999999,outputs/stats/tcm_rare_f1.csv,arm=tabicl
+tcm/rank/kumo/avg,d2,2.10,2.1,outputs/stats/tcm_ranks.csv,model=kumo
+tcm/rank/ours/avg,d2,5.90,5.9,outputs/stats/tcm_ranks.csv,model=OURS
+tcm/rank/tabicl/avg,d2,3.50,3.5,outputs/stats/tcm_ranks.csv,model=tabicl
+tcmdata/filters/min_cases_per_feature,,5,5,data/tcm/piwei_syndrome/construction.json,/filters/min_cases_per_feature
+tcmdata/label_source/case_text,,866,866,data/tcm/piwei_syndrome/construction.json,/label_source/case_text
+tcmdata/not_recorded/age,,33,33,data/tcm/piwei_syndrome/construction.json,/not_recorded/age
+tcmdata/not_recorded/duration,,134,134,data/tcm/piwei_syndrome/construction.json,/not_recorded/duration
+tcmdata/not_recorded/sex,,14,14,data/tcm/piwei_syndrome/construction.json,/not_recorded/sex
+tcmtop/3/1/weight,s2,$+2.33$,2.325646,outputs/tcm_weights/piwei_top_weights.csv,"class=脾胃虚寒证,rank=1,col=weight"
+tcmw/n,,969,969,outputs/tcm_weights/summary.json,/n
+tcmw/table/agree_all,pct1,96.9\%,0.9690402476780186,outputs/tcm_weights/summary.json,/table/agree_all
+tcmw/table/agree_test,pct1,96.6\%,0.9659442724458205,outputs/tcm_weights/summary.json,/table/agree_test
+wcase/public/err_max,sci,$3.4\times10^{-14}$,3.375077994860476e-14,outputs/stats/weight_cases.csv,"part=public,col=err_max"
+wcase/public/n_splits,,690,690,outputs/stats/weight_cases.csv,"part=public,col=n_splits"
+wcase/public/score_agree,pct1,99.9\%,0.9990460575876791,outputs/stats/weight_cases.csv,"part=public,col=score_agree"
+wcase/tcm/err_max,sci,$8.9\times10^{-15}$,8.881784197001252e-15,outputs/stats/weight_cases.csv,"part=tcm,col=err_max"
+wcase/tcm/n_splits,,30,30,outputs/stats/weight_cases.csv,"part=tcm,col=n_splits"
+wcase/tcm/score_agree,pct1,99.8\%,0.9976264189886481,outputs/stats/weight_cases.csv,"part=tcm,col=score_agree"
+wcs/datasets/ilpd/table/agree_all,pct1,88.9\%,0.888507718696398,outputs/weights/summary.json,/datasets/ilpd/table/agree_all
+wcs/datasets/ilpd/test_fold/macro_f1,d4,0.6548,0.654795376444861,outputs/weights/summary.json,/datasets/ilpd/test_fold/macro_f1
+wcs/datasets/thyroid-new/table/agree_all,pct1,99.5\%,0.9953488372093023,outputs/weights/summary.json,/datasets/thyroid-new/table/agree_all
+wcs/datasets/thyroid-new/test_fold/macro_f1,d4,0.9614,0.9614274390152704,outputs/weights/summary.json,/datasets/thyroid-new/test_fold/macro_f1
+wtab/all/branch/agree,pct1,79.0\%,0.7897679921435315,outputs/stats/weight_tables.csv,"part=all,table=branch,col=agree"
+wtab/all/matched/agree,pct1,95.8\%,0.9583551056463672,outputs/stats/weight_tables.csv,"part=all,table=kl_syn25_0.01,col=agree"
+wtab/all/matched/f1_fin,d4,0.7372,0.7372329631187874,outputs/stats/weight_tables.csv,"part=all,table=kl_syn25_0.01,col=f1_fin"
+wtab/cand/n,,44,44,outputs/stats/weight_candidates.csv,rows
+wtab/ds/min,pct1,87.8\%,0.8784428631797053,outputs/stats/weight_tables_ds.csv,min over data sets
+wtab/ds/min_name,,yeast,yeast,outputs/stats/weight_tables_ds.csv,data set with the lowest agreement
+wtab/seeds5_9/matched/agree,pct1,96.0\%,0.95997807496467,outputs/stats/weight_tables.csv,"part=seeds5_9,table=kl_syn25_0.01,col=agree"
+wtab/tcm/branch/agree,pct1,60.9\%,0.6087719298245614,outputs/stats/weight_tables.csv,"part=tcm,table=branch,col=agree"
+wtab/tcm/matched/f1_fin,d4,0.7493,0.7493217729147621,outputs/stats/weight_tables.csv,"part=tcm,table=kl_syn25_0.01,col=f1_fin"
+wtab/tcm/model/f1_fin,d4,0.7424,0.7423817999734051,outputs/stats/weight_tables.csv,"part=tcm,table=model,col=f1_fin"
+wtop/ilpd_top_weights/0/lower,g,1.25,1.25,outputs/weights/ilpd_top_weights.csv,row=0 col=lower
+wtop/ilpd_top_weights/0/weight,s2,$+0.63$,0.631437,outputs/weights/ilpd_top_weights.csv,row=0 col=weight
+wtop/ilpd_top_weights/1/lower,g,64.5,64.5,outputs/weights/ilpd_top_weights.csv,row=1 col=lower
+wtop/ilpd_top_weights/1/weight,s2,$+0.57$,0.569007,outputs/weights/ilpd_top_weights.csv,row=1 col=weight
+wtop/thyroid-new_top_weights/0/weight,s2,$-2.65$,-2.64556,outputs/weights/thyroid-new_top_weights.csv,row=0 col=weight
+wtop/thyroid-new_top_weights/11/upper,g,5.65,5.65,outputs/weights/thyroid-new_top_weights.csv,row=11 col=upper
+wtop/thyroid-new_top_weights/11/weight,s2,$+3.29$,3.28569,outputs/weights/thyroid-new_top_weights.csv,row=11 col=weight
+wtop/thyroid-new_top_weights/5/lower,g,12.95,12.95,outputs/weights/thyroid-new_top_weights.csv,row=5 col=lower
+wtop/thyroid-new_top_weights/5/weight,s2,$+4.06$,4.06149,outputs/weights/thyroid-new_top_weights.csv,row=5 col=weight
+wvs/model/macro_f1/delta,a4,0.0082,-0.008226553660501021,outputs/stats/weight_tables_vs.csv,"other=model,metric=macro_f1,col=delta"
+wvs/model/macro_f1/ds_p,p,$p=0.042$,0.04152512550354004,outputs/stats/weight_tables_vs.csv,"other=model,metric=macro_f1,col=ds_p"
+wvst/macro_f1/p,p,$p=0.017$,0.017453668639063835,outputs/stats/weight_tables_tcm_vs.csv,"metric=macro_f1,col=p"

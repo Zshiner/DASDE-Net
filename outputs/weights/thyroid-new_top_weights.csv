@@ -1,0 +1,16 @@
+dataset,class_name,rank,row,feature,lower,upper,level,n,weight
+thyroid-new,Normal,1,Total T4 > 12.95,Total T4,12.95,inf,,37,-2.64556
+thyroid-new,Normal,2,Total T4 ≤ 5.65,Total T4,-inf,5.65,,29,-2.54009
+thyroid-new,Normal,3,ΔTSH after TRH > 8.05,ΔTSH after TRH,8.05,inf,,21,-2.1999
+thyroid-new,Normal,4,ΔTSH after TRH ≤ 0.65,ΔTSH after TRH,-inf,0.65,,56,-1.25681
+thyroid-new,Normal,5,4.65 < ΔTSH after TRH ≤ 8.05,ΔTSH after TRH,4.65,8.05,,18,-0.938631
+thyroid-new,Hyperthyroid,1,Total T4 > 12.95,Total T4,12.95,inf,,37,4.06149
+thyroid-new,Hyperthyroid,2,Total T3 > 2.65,Total T3,2.65,inf,,33,2.68886
+thyroid-new,Hyperthyroid,3,ΔTSH after TRH > 8.05,ΔTSH after TRH,8.05,inf,,21,-2.297
+thyroid-new,Hyperthyroid,4,ΔTSH after TRH ≤ 0.65,ΔTSH after TRH,-inf,0.65,,56,1.96187
+thyroid-new,Hyperthyroid,5,Basal TSH > 4.2,Basal TSH,4.2,inf,,24,-1.79161
+thyroid-new,Hypothyroid,1,ΔTSH after TRH > 8.05,ΔTSH after TRH,8.05,inf,,21,4.49689
+thyroid-new,Hypothyroid,2,Total T4 ≤ 5.65,Total T4,-inf,5.65,,29,3.28569
+thyroid-new,Hypothyroid,3,4.65 < ΔTSH after TRH ≤ 8.05,ΔTSH after TRH,4.65,8.05,,18,2.68384
+thyroid-new,Hypothyroid,4,Basal TSH > 4.2,Basal TSH,4.2,inf,,24,2.42641
+thyroid-new,Hypothyroid,5,Total T3 > 2.65,Total T3,2.65,inf,,33,-2.09008
