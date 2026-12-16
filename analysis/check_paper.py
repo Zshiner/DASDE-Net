@@ -138,7 +138,7 @@ def claims(R, text):
                   for m in ("accuracy", "auroc"))
           and V("cw/ours/gmean/n_lose") + V("pc/ours-pc/gmean/n_lose")
           > (n_cw + len(FOUND)) / 2)
-    claim("its macro-F1 is significantly higher than that of "
+    claim("its macro-F1 significantly exceeds that of "
           "\\val{tcm/main/macro_f1/all/lose} of \\val{bench/n_rivals} baselines "
           "in split-level tests", tcm_counts)
     claim("In the ablations, removing cumulative encoding, the distribution "
@@ -782,9 +782,9 @@ def claims(R, text):
           "on every training fold",
           best_task_default and best_task_tuned and n_tuned_ok
           and set(UNTUNED) <= set(CLASSIC))
-    claim("The differences are significant for "
+    claim("At default operating points, the differences are significant for "
           "\\val{main/macro_f1/classic/ds_lose} in dataset-level tests, and "
-          "its G-mean is significantly higher than that of all "
+          "its G-mean significantly exceeds that of all "
           "\\val{bench/n_classic}",
           V("main/macro_f1/classic/ds_lose")
           == sum(dset("macro_f1", a) == 1 for a in CLASSIC)
@@ -1212,7 +1212,7 @@ def claims(R, text):
           and all(arm(a, "macro_f1") == -1
                   for a in ("A_off", "B_off", "C_off")))
     claim("The small differences from Gini-based and equal-frequency cuts "
-          "indicate that the benefit comes from the cumulative structure",
+          "indicate that the benefit comes mainly from the cumulative structure",
           V("abl/A1_gini/max_abs") < 0.002)
     claim("and significantly negative in four (imbalance ratios from 2 to "
           "below 3, imbalance ratios of at least 10",
