@@ -669,7 +669,7 @@ def t_tcm_results():
     rk = read_csv(STATS / "tcm_ranks.csv").set_index("model")
     s = begin(XCOL + "rrrrrrrr",
               ["Model"] + [MET_HEAD[m] for m in TCM_METS]
-              + ["\\shortstack{Rarest\\\\F1}", "\\shortstack{Average\\\\rank}"])
+              + ["\\shortstack{Rarest-\\\\class F1}", "\\shortstack{Average\\\\rank}"])
     s += ("\\textbf{DASDE-Net (ours)} & "
           + " & ".join(f"{mo[m]:.4f}" for m in TCM_METS)
           + f" & {pr.mean_ours.iloc[0]:.4f}"
